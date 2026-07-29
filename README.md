@@ -34,6 +34,4 @@ I am a recent **Computer Science graduate** passionate about systems programming
 ---
 
 ### 📫 Connect With Me
-
-* **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/your-username)
-* **Email:** [your.email@domain.com](mailto:your.email@domain.com)
+* **Email:** [your.email@domain.com](mailto:masindeshahid@gmail.com)
