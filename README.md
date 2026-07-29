@@ -1,6 +1,14 @@
-### Hi there, I'm Masinde Shahid 👋
+<!-- This README.md was updated by GitHub Copilot to include real projects, avatar, and badges -->
 
-Professional Software Engineer • Systems & Backend
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/258422510?v=4" alt="avatar" width="120" />
+  <h1 align="center">Hi there, I'm Masinde Shahid 👋</h1>
+  <p align="center">Professional Software Engineer • Systems & Backend</p>
+  <p align="center">
+    <img src="https://github.com/shahid-dg/Shahid/workflows/CI/badge.svg" alt="CI status" />
+    <img src="https://img.shields.io/badge/license-CC0-lightgrey.svg" alt="license" />
+  </p>
+</p>
 
 I build reliable, high-performance systems and backend services with a focus on memory efficiency, concurrency, and maintainable architecture. I enjoy working across the stack and shipping pragmatic solutions that scale.
 
@@ -17,21 +25,21 @@ I build reliable, high-performance systems and backend services with a focus on 
 
 ## Selected Projects
 
-- AFF — Full-stack web application with real-time features and a responsive UI
-  - Tech: Python, JavaScript, React
+- AFF — Complete program instrumentation for Android framework fuzzing (AFF)
+  - Tech: Python
   - Link: https://github.com/shahid-dg/AFF
+  - Notes: Program instrumentation targeting Java framework components for high-value fuzzing targets.
 
-- High-Performance Systems Utility (example)
-  - Tech: Rust / C++
-  - Description: Memory-efficient, concurrent tooling for systems-level workloads.
-  - Link: https://github.com/shahid-dg/repo-name
+- Diary — A clean web-based diary
+  - Tech: (web)
+  - Link: https://github.com/shahid-dg/Diary
+  - Notes: Lightweight, fast, and efficient journaling web application.
 
-- Modular Backend Core (example)
-  - Tech: PHP / JavaScript
-  - Description: Secure routing, modular architecture, and automated tests for reliable services.
-  - Link: https://github.com/shahid-dg/repo-name
+- Shahid — Personal profile and portfolio (this repository)
+  - Link: https://github.com/shahid-dg/Shahid
+  - Notes: This repository contains my public profile and links to featured projects.
 
-(Replace placeholder project links and descriptions above with live repositories and concise summaries when ready.)
+(If you prefer different projects or want more detailed one-line impact statements, tell me which repos to include.)
 
 ---
 
